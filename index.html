@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chun Wang, PhD student in computer science at HKUST. Research on multimodal learning, image generation and video generation.">
+  <title>Chun Wang · HKUST</title>
+  <link rel="canonical" href="https://chunwang.site/">
+  <link rel="icon" href="assets/home/chun-wang-seascape.webp">
+  <link rel="stylesheet" href="assets/home/home.css">
+  <script src="assets/home/home.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#about">Skip to content</a>
+  <header class="masthead">
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="wordmark" href="#top">chunwang.site</a>
+      <div class="menu">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="https://note.chunwang.site/">Course notes</a>
+        <a href="https://blog.chunwang.site/">Blog</a>
+      </div>
+    </nav>
+  </header>
+  <main class="wrap columns">
+    <aside class="profile" aria-labelledby="name">
+      <img class="portrait" src="assets/home/chun-wang-seascape.webp" alt="Chun Wang overlooking the sea and islands" width="560" height="560">
+      <div>
+        <h1 id="name">Chun Wang</h1>
+        <p class="profile-quote">There were sixpence all over the ground, but he looked up and saw the moon.</p>
+      </div>
+      <div class="profile-links">
+        <button type="button" class="email-contact" data-mailbox="Y29ubmVjdEBjaHVud2FuZy5zaXRl" hidden>Email</button>
+        <noscript><a href="mailto:&#x63;&#x6f;&#x6e;&#x6e;&#x65;&#x63;&#x74;&#x40;&#x63;&#x68;&#x75;&#x6e;&#x77;&#x61;&#x6e;&#x67;&#x2e;&#x73;&#x69;&#x74;&#x65;">Email</a></noscript>
+        <a href="https://github.com/Thorin215">GitHub</a>
+      </div>
+      <figure class="visitor-map">
+        <a href="https://mapmyvisitors.com/web/1c9qt" aria-label="View visitor statistics for chunwang.site">
+          <img src="assets/home/visitor-map-preview.png" width="180" height="112"
+               data-live-src="https://mapmyvisitors.com/map.png?d=MThWm1tzAYywtbax9bChhPzT-sz7SbHtb86Mn3hI8gQ&amp;cl=ffffff"
+               alt="Snapshot of the visitor map for chunwang.site">
+        </a>
+        <figcaption>Visitor map · Preview</figcaption>
+      </figure>
+    </aside>
+    <div class="content">
+      <section id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About me</h2>
+        <p>I’m a PhD student in Computer Science and Engineering at the Hong Kong University of Science and Technology (HKUST), advised by <a href="https://zjuchenlong.github.io/">Prof. Long Chen</a>.</p>
+        <p>I received my B.Eng. in Computer Science and Technology from the Turing Class at Zhejiang University’s Chu Kochen Honors College in 2026.</p>
+      </section>
+      <section id="publications" aria-labelledby="pub-heading">
+        <h2 id="pub-heading">Publications</h2>
+        <article class="paper" id="dm-vae">
+          <figure class="paper-figure">
+            <figcaption class="venue">arXiv 2026</figcaption>
+            <a class="figure-link" href="assets/home/figures/dm-vae.webp" data-figure-title="DM-VAE" data-figure-source="https://ustcchx.github.io/DM-VAE-page/static/images/fig2_framework.png" aria-label="Enlarge DM-VAE figure">
+              <img src="assets/home/figures/dm-vae-small.webp" alt="DM-VAE’s low-dimensional branch, high-dimensional branch and dual-manifold alignment objective" loading="lazy">
+            </a>
+          </figure>
+          <div class="paper-copy">
+            <h3><a href="https://arxiv.org/abs/2611.23964">Dual-Manifold Variational Autoencoders</a></h3>
+            <p class="authors">Hongxu Chen<sup>*</sup>, <strong>Chun Wang</strong><sup>*</sup>, Yanghao Wang, Hongxiang Li, Zhen Wang, Zhixiang Zhang, Long Chen <span class="equal">(* equal contribution)</span></p>
+            <p class="summary">DM-VAE uses a low-dimensional latent branch to guide a higher-dimensional one, preserving fine image detail while giving the diffusion model a smoother space to sample.</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2611.23964">Paper</a> <a href="https://ustcchx.github.io/DM-VAE-page/">Project</a> <a href="https://github.com/ustcchx/DM-VAE">Code</a> <a href="https://huggingface.co/Davidwang215/dmvae">Models</a></p>
+          </div>
+        </article>
+        <article class="paper" id="nexusqa">
+          <figure class="paper-figure">
+            <figcaption class="venue">ACM MM 2026</figcaption>
+            <a class="figure-link" href="assets/home/figures/nexusqa.webp" data-figure-title="NexusQA" data-figure-source="https://github.com/Daria8976/NexusQA/blob/main/assets/nexusqa_architecture.png" aria-label="Enlarge NexusQA figure">
+              <img src="assets/home/figures/nexusqa-small.webp" alt="NexusQA architecture showing the strategy, context and grounding agents" loading="lazy">
+            </a>
+          </figure>
+          <div class="paper-copy">
+            <h3><a href="https://doi.org/10.1145/3767308.3835487">NexusQA: Spatio-Temporal Interlacement Grounded VideoQA</a></h3>
+            <p class="authors">Xiaojun Ye, <strong>Chun Wang</strong>, Junliang Chen, Sheng Zhou, Rui Wang, Zixu Yan, Bingxin Jia, Bin Li, Yiren Song, Jiajun Bu</p>
+            <p class="summary">The model breaks a video question into steps and grounds its answer in the frames and object regions that support it.</p>
+            <p class="paper-links"><a href="https://zhoushengisnoob.github.io/papers/MM2026.pdf">Paper</a> <a href="https://doi.org/10.1145/3767308.3835487">DOI</a> <a href="https://github.com/Daria8976/NexusQA">Code</a></p>
+          </div>
+        </article>
+        <article class="paper" id="opsd-v">
+          <figure class="paper-figure">
+            <figcaption class="venue">arXiv 2026</figcaption>
+            <a class="figure-link" href="assets/home/figures/opsd-v.webp" data-figure-title="OPSD-V" data-figure-source="https://github.com/MeiGen-AI/OPSD-V/blob/main/assets/method.png" aria-label="Enlarge OPSD-V figure">
+              <img src="assets/home/figures/opsd-v-small.webp" alt="OPSD-V training pipeline with teacher and student KV caches" loading="lazy">
+            </a>
+          </figure>
+          <div class="paper-copy">
+            <h3><a href="https://arxiv.org/abs/2607.08766">OPSD-V: On-Policy Self-Distillation for Post-Training Few-Step Autoregressive Video Generators</a></h3>
+            <p class="authors">Hongyu Liu, <strong>Chun Wang</strong>, Feng Gao, Xuanhua He, Yue Ma, Ziyu Wan, Yong Zhang, Xiaoming Wei, Qifeng Chen</p>
+            <p class="summary">A teacher with access to real video context corrects the student’s own rollouts, reducing errors that accumulate during long video generation.</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2607.08766">Paper</a> <a href="https://github.com/MeiGen-AI/OPSD-V">Code</a></p>
+          </div>
+        </article>
+        <article class="paper" id="gre">
+          <figure class="paper-figure">
+            <figcaption class="venue">NeurIPS 2025</figcaption>
+            <a class="figure-link" href="assets/home/figures/gre.webp" data-figure-title="GRE Suite" data-figure-source="https://github.com/Thorin215/GRE/blob/main/assets/model.png" aria-label="Enlarge GRE Suite figure">
+              <img src="assets/home/figures/gre-small.webp" alt="GRE Suite data construction, supervised fine-tuning and reinforcement learning stages" loading="lazy">
+            </a>
+          </figure>
+          <div class="paper-copy">
+            <h3><a href="https://proceedings.nips.cc/paper_files/paper/2025/hash/854a9ab0f323b841955e70ca383b27d1-Abstract-Conference.html">GRE Suite: Geo-localization Inference via Fine-Tuned Vision-Language Models and Enhanced Reasoning Chains</a></h3>
+            <p class="authors"><strong>Chun Wang</strong><sup>*</sup>, Xiaojun Ye<sup>*</sup>, Xiaoran Pan, Zihao Pan, Haofan Wang, Yiren Song <span class="equal">(* equal contribution)</span></p>
+            <p class="summary">A vision-language model uses clues such as vegetation, road signs and architecture to reason about where a photograph was taken.</p>
+            <p class="paper-links"><a href="https://proceedings.nips.cc/paper_files/paper/2025/hash/854a9ab0f323b841955e70ca383b27d1-Abstract-Conference.html">Paper</a> <a href="https://github.com/Thorin215/GRE">Code</a></p>
+          </div>
+        </article>
+        <article class="paper" id="m4bench">
+          <figure class="paper-figure">
+            <figcaption class="venue">IJCAI 2025</figcaption>
+            <a class="figure-link" href="assets/home/figures/m4bench.webp" data-figure-title="M4Bench" data-figure-source="https://www.ijcai.org/proceedings/2025/0762.pdf#page=1" aria-label="Enlarge M4Bench figure">
+              <img src="assets/home/figures/m4bench-small.webp" alt="M4Bench task design showing five levels of comparison on a pair of umbrella images" loading="lazy">
+            </a>
+          </figure>
+          <div class="paper-copy">
+            <h3><a href="https://www.ijcai.org/proceedings/2025/762">M4Bench: A Benchmark of Multi-domain Multi-granularity Multi-image Understanding for Multi-modal Large Language Models</a></h3>
+            <p class="authors">Xiaojun Ye, Guanbao Liang, <strong>Chun Wang</strong>, Liangcheng Li, Pengfei Ke, Rui Wang, Bingxin Jia, Gang Huang, Qiao Sun, Sheng Zhou</p>
+            <p class="summary">Five visual comparison tasks test whether models can match objects across images, track changes in their parts and identify small differences.</p>
+            <p class="paper-links"><a href="https://www.ijcai.org/proceedings/2025/762">Paper</a> <a href="https://github.com/eaglelab-zju/M4Bench">Code</a></p>
+          </div>
+        </article>
+        <article class="paper" id="causal-llava">
+          <figure class="paper-figure">
+            <figcaption class="venue">arXiv 2025</figcaption>
+            <a class="figure-link" href="assets/home/figures/causal-llava.webp" data-figure-title="Causal-LLaVA" data-figure-source="https://arxiv.org/html/2505.19474v1/architecture.png" aria-label="Enlarge Causal-LLaVA figure">
+              <img src="assets/home/figures/causal-llava-small.webp" alt="Causal-LLaVA visual and textual branches and the disentangled decoder" loading="lazy">
+            </a>
+          </figure>
+          <div class="paper-copy">
+            <h3><a href="https://arxiv.org/abs/2505.19474">Causal-LLaVA: Causal Disentanglement for Mitigating Hallucination in Multimodal Large Language Models</a></h3>
+            <p class="authors">Xinmiao Hu, <strong>Chun Wang</strong>, Ruihe An, ChenYu Shao, Xiaojun Ye, Sheng Zhou, Liangcheng Li</p>
+            <p class="summary">Causal interventions separate visual evidence from learned object associations to reduce hallucinations in image descriptions.</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2505.19474">Paper</a> <a href="https://github.com/IgniSavium/Causal-LLaVA">Code</a></p>
+          </div>
+        </article>
+        <article class="paper" id="psdiffusion">
+          <figure class="paper-figure">
+            <figcaption class="venue">arXiv 2025</figcaption>
+            <a class="figure-link" href="assets/home/figures/psdiffusion.webp" data-figure-title="PSDiffusion" data-figure-source="https://arxiv.org/html/2505.11468v1/pipeline.png" aria-label="Enlarge PSDiffusion figure">
+              <img src="assets/home/figures/psdiffusion-small.webp" alt="PSDiffusion pipeline with global and layer prompts, a transparent VAE and inter-layer attention" loading="lazy">
+            </a>
+          </figure>
+          <div class="paper-copy">
+            <h3><a href="https://arxiv.org/abs/2505.11468">PSDiffusion: Harmonized Multi-Layer Image Generation via Layout and Appearance Alignment</a></h3>
+            <p class="authors">Dingbang Huang, Wenbo Li, Yifei Zhao, Xinyu Pan, <strong>Chun Wang</strong>, Yanhong Zeng, Bo Dai</p>
+            <p class="summary">A diffusion model generates editable image layers together so that their positions, lighting and interactions agree in the final composition.</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2505.11468">Paper</a> <a href="https://dingbang777.github.io/PSDiffusion_Website/">Project</a></p>
+          </div>
+        </article>
+        <article class="paper" id="focusedad">
+          <figure class="paper-figure">
+            <figcaption class="venue">arXiv 2025</figcaption>
+            <a class="figure-link" href="assets/home/figures/focusedad.webp" data-figure-title="FocusedAD" data-figure-source="https://arxiv.org/html/2504.12157v1/architecture.png" aria-label="Enlarge FocusedAD figure">
+              <img src="assets/home/figures/focusedad-small.webp" alt="FocusedAD architecture linking character portraits, scene features and the language model" loading="lazy">
+            </a>
+          </figure>
+          <div class="paper-copy">
+            <h3><a href="https://arxiv.org/abs/2504.12157">FocusedAD: Character-centric Movie Audio Description</a></h3>
+            <p class="authors">Xiaojun Ye, <strong>Chun Wang</strong>, Yiren Song, Sheng Zhou, Liangcheng Li, Jiajun Bu</p>
+            <p class="summary">The system identifies the active characters in a scene and names them when generating audio descriptions for dialogue-free passages.</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2504.12157">Paper</a></p>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap footer">
+    <span>Chun Wang</span>
+    <a href="#top">Back to top</a>
+  </footer>
+  <dialog id="figure-viewer" aria-labelledby="figure-title">
+    <div class="viewer-bar"><h2 id="figure-title">Paper figure</h2><form method="dialog"><button autofocus>Close</button></form></div>
+    <img id="figure-image" alt="">
+    <p class="viewer-links"><a id="full-size">Open full-size image</a><a id="figure-source">Figure source</a></p>
+  </dialog>
+</body>
+</html>
